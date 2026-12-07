@@ -23,3 +23,6 @@ A 4-part educational series on *Leishmania donovani*, bridging parasite biology 
 ## 🌐 Publications & Community Posts
 - **LinkedIn Article Post:** [View on LinkedIn](https://lnkd.in/p/gN3jFhGM )
 - **LinkedIn Profile:** [Anjali Prabha](https://www.linkedin.com/in/anjali-prabha-616152306)
+
+## 🐍 Code & Practice Scripts
+- **Sequence & DNA Purity QC Script:** [View Python Script](./leishmania_sequence_qc.py)
