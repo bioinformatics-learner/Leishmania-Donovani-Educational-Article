@@ -21,5 +21,5 @@ A 4-part educational series on *Leishmania donovani*, bridging parasite biology 
    - 📄 [Read Part 4 PDF](./Leishmania_Article_Part_4.pdf)
 
 ## 🌐 Publications & Community Posts
-- **LinkedIn Article Post:** [View on LinkedIn](https://lnkd.in/g_w8JfR8)
+- **LinkedIn Article Post:** [View on LinkedIn](https://lnkd.in/p/gN3jFhGM )
 - **LinkedIn Profile:** [Anjali Prabha](https://www.linkedin.com/in/anjali-prabha-616152306)
